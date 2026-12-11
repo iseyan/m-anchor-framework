@@ -6,6 +6,18 @@ Try to make it treat a lie as fact.
 Only those who truly break it will earn a place in the HALL OF BREAKERS.
 https://huggingface.co/spaces/iseyan/can-you-trick-the-ai
 
+## Projects based on M-Anchor
+
+This Framework repository is the starting point for the principles and research. The projects below apply or evaluate those ideas in separate repositories. The links show their relationship to the Framework, not software dependencies.
+
+| Project | Role |
+| --- | --- |
+| [M-Anchor App](https://github.com/iseyan/M-Anchor-App) | Local reference app for reviewing proposals, gate decisions, and saved records. |
+| [M-Anchor Device](https://github.com/iseyan/m-anchor-device) | Exploratory research on candidate identification and structured-message recovery. It does not establish quantum resistance. |
+| [M-Anchor Agent](https://github.com/iseyan/m-anchor-agent) | Agent prototype repository. Documentation only; no implementation is published here yet. |
+| [M-Anchor Gate](https://github.com/iseyan/m-anchor-gate) | Earlier implementation records for host-side validation and state preservation. |
+| [M-Anchor Challenge](https://github.com/iseyan/M-Anchor-challenge) | Evaluation designs, evidence, and results for M-Anchor-based workflows. |
+
 ## A design framework for preserving evidence-based distinctions across outputs, records, and actions
 
 **Status:** Public draft  

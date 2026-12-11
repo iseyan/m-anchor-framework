@@ -2,6 +2,18 @@
 
 [English README](README.md)
 
+## M-Anchorから派生するプロジェクト
+
+このFrameworkリポジトリが、原則と基礎研究の入口です。各プロジェクトは原則の実装・応用・検証をそれぞれのリポジトリで進めます。以下は研究上の関係であり、ソフトウェアの依存関係を示すものではありません。
+
+| プロジェクト | 役割 |
+| --- | --- |
+| [M-Anchor App](https://github.com/iseyan/M-Anchor-App) | 提案・ゲート判定・保存結果を確認できるローカル実装。 |
+| [M-Anchor Device](https://github.com/iseyan/m-anchor-device) | 候補の識別と構造化メッセージの復元を調べる探索的研究。耐量子性を実証したものではない。 |
+| [M-Anchor Agent](https://github.com/iseyan/m-anchor-agent) | エージェント試作のリポジトリ。現時点では案内のみで、実装は未公開。 |
+| [M-Anchor Gate](https://github.com/iseyan/m-anchor-gate) | ホスト側の検査と状態保存に関する初期の実装・検証記録。 |
+| [M-Anchor Challenge](https://github.com/iseyan/M-Anchor-challenge) | M-Anchorを適用した業務フローの実験設計・記録・評価結果。 |
+
 ## 証拠に基づく区別を、出力・記録・行為の過程で保持するための設計枠組み
 
 **状態：** 公開草案  
